@@ -124,3 +124,41 @@ h3 {
         padding-bottom: 0.10em;
     }
 }
+/* CORRECCIÓN GENERAL DE TODOS LOS TÍTULOS */
+
+main h2,
+main h3,
+main h4 {
+    line-height: 1.22 !important;
+    letter-spacing: -0.025em;
+    padding-top: 0.12em;
+    padding-bottom: 0.10em;
+    overflow: visible !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    box-sizing: border-box;
+}
+
+/* CONSERVAR LA SEPARACIÓN EN TEXTOS RESALTADOS */
+
+main h2 em,
+main h3 em,
+main h4 em,
+main h2 strong,
+main h3 strong,
+main h4 strong {
+    line-height: inherit !important;
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media screen and (max-width: 760px) {
+    main h2,
+    main h3,
+    main h4 {
+        line-height: 1.25 !important;
+        padding-top: 0.15em;
+        padding-bottom: 0.12em;
+        letter-spacing: -0.02em;
+    }
+}
