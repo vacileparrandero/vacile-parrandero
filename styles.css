@@ -46,16 +46,17 @@ h2 {
 }
 
 .hero-copy h1 {
-  width: 100%;
-  max-width: 100%;
- font-size: clamp(2.5rem, 4.2vw, 4.5rem);
-line-height: 1.08;
-letter-spacing: -0.025em;
-max-width: 650px;
-  white-space: normal;
-  overflow-wrap: normal;
-  word-break: normal;
-  box-sizing: border-box;
+    width: 100%;
+    max-width: 650px;
+    font-size: clamp(2.5rem, 4.2vw, 4.5rem);
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    white-space: normal;
+    overflow: visible;
+    word-break: normal;
+    box-sizing: border-box;
+    padding-top: 0.12em;
+}
 }
 
 .hero-copy h1 em {
@@ -65,7 +66,8 @@ max-width: 650px;
 @media (max-width: 760px) {
   .hero-copy h1 {
     font-size: clamp(2.3rem, 8vw, 3.5rem);
-line-height: 1.08;
-letter-spacing: -0.025em;
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    padding-top: 0.12em;
   }
 }
