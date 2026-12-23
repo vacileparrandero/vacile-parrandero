@@ -102,3 +102,25 @@ h3 {
         padding-top: 0.12em;
     }
 }
+/* CORRECCIÓN DE TÍTULOS DE SECCIONES */
+
+.music-heading h2,
+.gallery-heading h2 {
+    line-height: 1.22 !important;
+    letter-spacing: -0.025em;
+    padding-top: 0.12em;
+    padding-bottom: 0.08em;
+    overflow: visible;
+    word-break: normal;
+}
+
+/* AJUSTE PARA PANTALLAS PEQUEÑAS */
+
+@media (max-width: 760px) {
+    .music-heading h2,
+    .gallery-heading h2 {
+        line-height: 1.25 !important;
+        padding-top: 0.15em;
+        padding-bottom: 0.10em;
+    }
+}
