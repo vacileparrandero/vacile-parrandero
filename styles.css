@@ -71,3 +71,34 @@ h2 {
     padding-top: 0.12em;
   }
 }
+/* CORRECCIÓN DE INTERLINEADO EN LOS DEMÁS TÍTULOS */
+
+h2 {
+    line-height: 1.22;
+    letter-spacing: -0.02em;
+    padding-top: 0.12em;
+    overflow: visible;
+    word-break: normal;
+}
+
+h3 {
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    padding-top: 0.10em;
+    overflow: visible;
+    word-break: normal;
+}
+
+/* AJUSTES PARA MÓVILES */
+
+@media (max-width: 760px) {
+    h2 {
+        line-height: 1.24;
+        padding-top: 0.14em;
+    }
+
+    h3 {
+        line-height: 1.27;
+        padding-top: 0.12em;
+    }
+}
