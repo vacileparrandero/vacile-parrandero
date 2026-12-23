@@ -299,3 +299,80 @@ main h4 strong {
     max-height: 620px !important;
   }
 }
+
+
+/* FIX DEFINITIVO DE GALERÍA — conservar proporciones originales */
+#galeria .photo-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-flow: row !important;
+  grid-auto-rows: auto !important;
+  align-items: start !important;
+  gap: 18px !important;
+}
+#galeria .photo-grid > figure,
+#galeria .photo-grid > figure.photo-tall {
+  display: flex !important;
+  flex-direction: column !important;
+  align-self: start !important;
+  width: 100% !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  grid-row: auto !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #160004 !important;
+  border: 1px solid #d99e3c88 !important;
+}
+#galeria .photo-grid > figure > img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+  filter: none !important;
+  background: #160004 !important;
+}
+#galeria .photo-grid > figure > video {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  aspect-ratio: 464 / 832 !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: #160004 !important;
+}
+#galeria .photo-grid > figure > figcaption {
+  position: static !important;
+  display: block !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  height: auto !important;
+  padding: 13px 14px !important;
+  margin: 0 !important;
+  line-height: 1.45 !important;
+  background: #260006 !important;
+  color: #ffe4a7 !important;
+  font-size: 9px !important;
+  letter-spacing: .14em !important;
+}
+#galeria .photo-grid > figure > figcaption span {
+  float: right;
+  color: var(--gold2);
+}
+@media (max-width: 900px) {
+  #galeria .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 560px) {
+  #galeria .photo-grid { grid-template-columns: 1fr !important; gap: 14px !important; }
+  #galeria .photo-grid > figure > figcaption { padding: 11px 12px !important; font-size: 8px !important; }
+}
