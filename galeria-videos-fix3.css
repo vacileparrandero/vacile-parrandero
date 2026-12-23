@@ -1,0 +1,4 @@
+/* Pega este bloque al FINAL de styles.css */
+#galeria .photo-grid > figure.video-card{display:flex!important;flex-direction:column!important;align-items:stretch!important;height:auto!important;min-height:0!important;aspect-ratio:auto!important;overflow:hidden!important}
+#galeria .photo-grid > figure.video-card > video{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:464/832!important;object-fit:contain!important;object-position:center!important;flex:0 0 auto!important;background:#160004!important}
+#galeria .photo-grid > figure.video-card > figcaption{flex:0 0 auto!important;position:static!important}
