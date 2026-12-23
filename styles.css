@@ -376,3 +376,92 @@ main h4 strong {
   #galeria .photo-grid { grid-template-columns: 1fr !important; gap: 14px !important; }
   #galeria .photo-grid > figure > figcaption { padding: 11px 12px !important; font-size: 8px !important; }
 }
+
+
+/* FIX 3: proporción intrínseca explícita para los videos verticales */
+#galeria .photo-grid > figure.video-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  overflow: hidden !important;
+}
+#galeria .photo-grid > figure.video-card > video {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 464 / 832 !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  flex: 0 0 auto !important;
+  background: #160004 !important;
+}
+#galeria .photo-grid > figure.video-card > figcaption {
+  flex: 0 0 auto !important;
+  position: static !important;
+}
+
+
+/* FIX 4 — contenedor con proporción fija para evitar que el video se aplaste o recorte */
+#galeria .photo-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-flow: row !important;
+  grid-auto-rows: auto !important;
+  align-items: start !important;
+  gap: 18px !important;
+}
+#galeria .photo-grid > figure.video-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-self: start !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+}
+#galeria .photo-grid > figure.video-card > .video-frame {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 464 / 832 !important;
+  overflow: hidden !important;
+  background: #160004 !important;
+  flex: none !important;
+}
+#galeria .photo-grid > figure.video-card > .video-frame > video {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #160004 !important;
+}
+#galeria .photo-grid > figure.video-card > figcaption {
+  position: static !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  flex: none !important;
+}
+@media (max-width: 900px) {
+  #galeria .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 560px) {
+  #galeria .photo-grid { grid-template-columns: 1fr !important; gap: 14px !important; }
+}
