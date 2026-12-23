@@ -162,3 +162,21 @@ main h4 strong {
         letter-spacing: -0.02em;
     }
 }
+/* CORRECCIÓN DEL TÍTULO NUESTRA HISTORIA */
+
+.story-heading h2 {
+    line-height: 1.22 !important;
+    letter-spacing: -0.025em;
+    padding-top: 0.12em;
+    padding-bottom: 0.10em;
+    overflow: visible !important;
+    word-break: normal !important;
+}
+
+@media (max-width: 760px) {
+    .story-heading h2 {
+        line-height: 1.25 !important;
+        padding-top: 0.15em;
+        padding-bottom: 0.12em;
+    }
+}
